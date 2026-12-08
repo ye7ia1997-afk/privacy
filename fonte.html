@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Fonte (محاسبي)</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;padding:2rem 1.25rem 4rem;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",Arial,sans-serif;color:#1a1a1a;background:#fff}
+main{max-width:46rem;margin:0 auto}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 .35rem}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+p,li{margin:.6rem 0}
+ul{padding-left:1.25rem}
+.meta{color:#555;font-size:.95rem;margin:0 0 1.5rem}
+.box{background:#f4f6f8;border-left:4px solid #2f6f4f;padding:.9rem 1rem;margin:1.5rem 0}
+.note{background:#fdf6e3;border-left:4px solid #b58900;padding:.9rem 1rem;margin:1.5rem 0}
+code{background:#f0f0f0;padding:.1rem .3rem;border-radius:3px;font-size:.9em;word-break:break-all}
+hr{border:0;border-top:1px solid #ddd;margin:3rem 0}
+.ar{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+.ar ul{padding-left:0;padding-right:1.25rem}
+a{color:#1a5fb4}
+footer{margin-top:3rem;font-size:.9rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#121212;color:#e8e8e8}.meta,footer{color:#aaa}.box{background:#1e1e1e;border-left-color:#5aa37c}.note{background:#2a2416;border-left-color:#b58900}code{background:#2a2a2a}a{color:#8ab4f8}hr{border-top-color:#333}}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy - Fonte (محاسبي)</h1>
+<p class="meta">App: Fonte (محاسبي) &middot; package <code>com.fonte.accountant</code><br>
+Developer: Yehia Ahmed, Alexandria, Egypt<br>
+Contact: <a href="mailto:thegigglesprouts@gmail.com">thegigglesprouts@gmail.com</a><br>
+Last updated: 8 December 2026</p>
+
+<div class="box">
+<p><strong>In short:</strong> Fonte works out Egyptian salary, tax, pension, gratuity, zakat, customs, property and budget figures on your phone. The numbers you enter stay on the phone. The app uses the internet for one purpose only: to download the current gold price and the current US dollar exchange rate. There is no account, no advertising, no analytics and no tracking, and nothing you type is sent anywhere.</p>
+</div>
+
+<h2>1. The one permission the app asks for</h2>
+<p>Fonte declares a single Android permission: <code>android.permission.INTERNET</code>. It exists to download prices. Nothing else in the app uses the network, and the app asks for no other permission, so it cannot read your contacts, location, camera, microphone, photos or files.</p>
+
+<h2>2. What the app downloads, and what those servers see</h2>
+<ul>
+<li><code>https://getdaleelak.com/api/v1/feed.json</code> - gold prices (18, 21 and 24 karat, and the gold pound), shown in the app as "Prices by Daleelak" with their source date.</li>
+<li><code>https://open.er-api.com/v6/latest/USD</code> - the US dollar exchange rate used for currency conversion.</li>
+</ul>
+<p>Both are ordinary HTTPS requests for a public data file. The app does not put anything you typed into the request: no name, no salary, no amounts, no account and no device identifier.</p>
+<p>As with any request on the internet, the server that answers sees the connection: your IP address, the time, and standard request details. That happens because the request has to reach them. The developer does not receive, keep or use that information. Those two services handle the requests they receive under their own privacy policies, published on their own websites.</p>
+
+<h2>3. What stays on your phone</h2>
+<ul>
+<li>Everything you enter: salaries, allowances, gold weights, property prices, customs values, budget entries and the results.</li>
+<li>The last prices the app downloaded, saved on the phone so the app can still show them when you are offline.</li>
+</ul>
+<p>All of it is in the app's private storage on your device. The developer has no server that receives it and cannot read it.</p>
+
+<h2>4. What the app does not do</h2>
+<ul>
+<li>No account, sign-in or profile.</li>
+<li>No advertising and no advertising SDK.</li>
+<li>No analytics, crash reporting or Firebase.</li>
+<li>No device identifiers: no advertising ID, no IMEI, no Android ID.</li>
+<li>No location, contacts, camera, microphone or photo access.</li>
+<li>No sale, rental or sharing of personal data with anyone. The app collects none to sell.</li>
+</ul>
+
+<h2>5. Android's own backup</h2>
+<p>The app allows Android's built-in backup (<code>android:allowBackup="true"</code>). If backup is turned on for your Google account, Android may copy the app's data, including the figures and price snapshots saved inside the app, to your Google account so it can be restored on a new device. That copy is made and held by Android and Google under Google's terms. The app does not make it, and the developer cannot see or retrieve it.</p>
+<p>You can turn backup off, or exclude this app, in your phone's settings (typically Settings &rarr; System &rarr; Backup).</p>
+
+<h2>6. Deleting your data</h2>
+<p>Uninstalling the app deletes everything it stored on your phone. There is no copy anywhere else that the developer could delete for you, because the app never sent your figures to the developer. If Android already made a backup, that backup follows your Google backup settings.</p>
+
+<h2>7. Third-party services</h2>
+<p>The app connects to two price services, and only to them: Daleelak (<code>getdaleelak.com</code>) for gold prices and ExchangeRate-API (<code>open.er-api.com</code>) for the dollar rate. No other service, network or server is contacted. The developer sends these services no information about you, and receives nothing back about you.</p>
+
+<div class="note">
+<p><strong>Note about the wording inside version 8.9.</strong> Some text inside the current version of the app says that the app "asks for no internet permission". That sentence is wrong. Fonte does use the internet, for the two price requests described in section 2, and it declares the INTERNET permission. The wording is being corrected in the next update. This page describes what the app actually does.</p>
+</div>
+
+<h2>8. Children</h2>
+<p>Fonte is a calculator for adults handling salaries, taxes and personal budgets. It is not directed at children, and it collects no data from anyone.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If a future version of Fonte starts doing something different, for example a new online service, this page will be updated before that version is released and the date above will change.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy or the app: <a href="mailto:thegigglesprouts@gmail.com">thegigglesprouts@gmail.com</a>.</p>
+
+<hr>
+
+<div class="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية - محاسبي</h1>
+<p class="meta">التطبيق: محاسبي (Fonte) &middot; الحزمة <code>com.fonte.accountant</code><br>
+المطوّر: يحيى أحمد، الإسكندرية، مصر<br>
+للتواصل: <a href="mailto:thegigglesprouts@gmail.com">thegigglesprouts@gmail.com</a><br>
+آخر تحديث: 8 ديسمبر 2026</p>
+
+<div class="box">
+<p><strong>باختصار:</strong> تطبيق محاسبي يحسب أرقام الراتب والضرائب والمعاش والمكافأة والزكاة والجمارك وتمويل العقار والميزانية المصرية على هاتفك. الأرقام التي تدخلها تبقى على الهاتف. ويستخدم التطبيق الإنترنت لغرض واحد فقط: تنزيل سعر الذهب الحالي وسعر صرف الدولار الحالي. لا يوجد حساب، ولا إعلانات، ولا أدوات تحليل استخدام، ولا تتبّع، ولا يُرسَل أي شيء تكتبه إلى أي مكان.</p>
+</div>
+
+<h2>1. الإذن الوحيد الذي يطلبه التطبيق</h2>
+<p>يطلب التطبيق إذناً واحداً فقط في أندرويد: <code>android.permission.INTERNET</code>، وهو موجود لتنزيل الأسعار. ولا يستخدم أي جزء آخر من التطبيق الشبكة، ولا يطلب التطبيق أي إذن آخر، ولذلك لا يستطيع قراءة جهات الاتصال أو الموقع أو الكاميرا أو الميكروفون أو الصور أو الملفات.</p>
+
+<h2>2. ما ينزّله التطبيق، وما تراه تلك الخوادم</h2>
+<ul>
+<li><code>https://getdaleelak.com/api/v1/feed.json</code> - أسعار الذهب (عيار 18 و21 و24 والجنيه الذهب)، وتظهر في التطبيق بعنوان "الأسعار من دليلَك" مع تاريخ المصدر.</li>
+<li><code>https://open.er-api.com/v6/latest/USD</code> - سعر صرف الدولار الأمريكي المستخدم في تحويل العملات.</li>
+</ul>
+<p>الطلبان طلبان عاديان عبر HTTPS لملف بيانات عام. ولا يضع التطبيق في الطلب أي شيء كتبته أنت: لا اسم، ولا راتب، ولا مبالغ، ولا حساب، ولا معرّف للجهاز.</p>
+<p>وكما يحدث في أي طلب على الإنترنت، يرى الخادم الذي يجيب الاتصال: عنوان IP الخاص بك، والوقت، وتفاصيل الطلب المعتادة. وهذا يحدث لأن الطلب لا بد أن يصل إليه. والمطوّر لا يستقبل هذه المعلومات ولا يحتفظ بها ولا يستخدمها. وتتعامل هاتان الخدمتان مع الطلبات التي تصلهما وفق سياسات الخصوصية الخاصة بهما والمنشورة على مواقعهما.</p>
+
+<h2>3. ما يبقى على هاتفك</h2>
+<ul>
+<li>كل ما تدخله: الرواتب والبدلات وأوزان الذهب وأسعار العقارات وقيم الجمارك وبنود الميزانية والنتائج.</li>
+<li>آخر أسعار نزّلها التطبيق، محفوظة على الهاتف حتى يستطيع عرضها وأنت غير متصل بالإنترنت.</li>
+</ul>
+<p>كل ذلك في مساحة التخزين الخاصة بالتطبيق على جهازك. ولا يملك المطوّر أي خادم يستقبلها ولا يستطيع قراءتها.</p>
+
+<h2>4. ما لا يفعله التطبيق</h2>
+<ul>
+<li>لا حساب ولا تسجيل دخول ولا ملف شخصي.</li>
+<li>لا إعلانات ولا مكتبات إعلانية.</li>
+<li>لا أدوات تحليل استخدام ولا تقارير أعطال ولا Firebase.</li>
+<li>لا معرّفات للجهاز: لا معرّف إعلاني ولا IMEI ولا معرّف أندرويد.</li>
+<li>لا وصول إلى الموقع أو جهات الاتصال أو الكاميرا أو الميكروفون أو الصور.</li>
+<li>لا بيع ولا تأجير ولا مشاركة لبيانات شخصية مع أي جهة، لأنه لا يجمع أي بيانات ليبني عليها شيئاً.</li>
+</ul>
+
+<h2>5. النسخ الاحتياطي الخاص بأندرويد</h2>
+<p>يسمح التطبيق بالنسخ الاحتياطي المدمج في أندرويد (<code>android:allowBackup="true"</code>). وإذا كانت النسخة الاحتياطية مفعّلة في حساب جوجل الخاص بك، فقد ينسخ أندرويد بيانات التطبيق، ومنها الأرقام ونسخ الأسعار المحفوظة داخله، إلى حساب جوجل الخاص بك حتى يمكن استعادتها على جهاز جديد. هذه النسخة ينشئها ويحتفظ بها أندرويد وجوجل وفق شروطهما، ولا ينشئها التطبيق، ولا يستطيع المطوّر رؤيتها أو استرجاعها.</p>
+<p>يمكنك إيقاف النسخ الاحتياطي أو استثناء هذا التطبيق من إعدادات هاتفك (عادةً: الإعدادات &rarr; النظام &rarr; النسخ الاحتياطي).</p>
+
+<h2>6. حذف بياناتك</h2>
+<p>حذف التطبيق يزيل كل ما خزّنه على هاتفك. ولا توجد نسخة أخرى يستطيع المطوّر حذفها لك، لأن التطبيق لم يرسل أرقامك إلى المطوّر أبداً. وإذا كان أندرويد قد أنشأ نسخة احتياطية بالفعل، فتلك النسخة تتبع إعدادات النسخ الاحتياطي في حساب جوجل.</p>
+
+<h2>7. خدمات خارجية</h2>
+<p>يتصل التطبيق بخدمتي أسعار فقط، ولا يتصل بغيرهما: دليلَك (<code>getdaleelak.com</code>) لأسعار الذهب، وExchangeRate-API (<code>open.er-api.com</code>) لسعر الدولار. ولا يتصل بأي خدمة أو شبكة أو خادم آخر. ولا يرسل المطوّر إلى هاتين الخدمتين أي معلومات عنك، ولا يستقبل عنهما أي معلومات عنك.</p>
+
+<div class="note">
+<p><strong>ملاحظة عن نص داخل الإصدار 8.9.</strong> يوجد نص داخل الإصدار الحالي من التطبيق يقول إن التطبيق "لا يطلب إذن الإنترنت". هذه الجملة غير صحيحة. فالتطبيق يستخدم الإنترنت في طلبي الأسعار الموصوفين في القسم 2، ويطلب إذن INTERNET. ويجري تصحيح هذا النص في التحديث القادم. وهذه الصفحة تصف ما يفعله التطبيق فعلاً.</p>
+</div>
+
+<h2>8. الأطفال</h2>
+<p>محاسبي آلة حسابية للبالغين في شؤون الرواتب والضرائب والميزانيات الشخصية، وليس موجهاً إلى الأطفال، ولا يجمع أي بيانات من أي شخص.</p>
+
+<h2>9. تغييرات على هذه السياسة</h2>
+<p>إذا بدأ إصدار مستقبلي من التطبيق في فعل شيء مختلف، مثل خدمة جديدة تحتاج الإنترنت، فسيتم تحديث هذه الصفحة قبل إصدار ذلك الإصدار، وسيتغير التاريخ المذكور أعلاه.</p>
+
+<h2>10. التواصل</h2>
+<p>لأي سؤال عن هذه السياسة أو عن التطبيق: <a href="mailto:thegigglesprouts@gmail.com">thegigglesprouts@gmail.com</a>.</p>
+</div>
+
+<footer>This policy covers the Fonte app (<code>com.fonte.accountant</code>) published on Google Play. <a href="./sertak.html">Privacy policy for Sertak (سيرتك)</a></footer>
+</main>
+</body>
+</html>
