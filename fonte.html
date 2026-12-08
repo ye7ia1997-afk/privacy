@@ -42,7 +42,7 @@ Last updated: 8 December 2026</p>
 <h2>2. What the app downloads, and what those servers see</h2>
 <ul>
 <li><code>https://getdaleelak.com/api/v1/feed.json</code> - gold prices (18, 21 and 24 karat, and the gold pound), shown in the app as "Prices by Daleelak" with their source date.</li>
-<li><code>https://open.er-api.com/v6/latest/USD</code> - the US dollar exchange rate used for currency conversion.</li>
+<li><code>https://open.er-api.com/v6/latest/USD</code> - the US dollar exchange rate, called only as a fallback: the dollar rate normally arrives inside Daleelak's feed, and this host is asked only when that feed does not answer.</li>
 </ul>
 <p>Both are ordinary HTTPS requests for a public data file. The app does not put anything you typed into the request: no name, no salary, no amounts, no account and no device identifier.</p>
 <p>As with any request on the internet, the server that answers sees the connection: your IP address, the time, and standard request details. That happens because the request has to reach them. The developer does not receive, keep or use that information. Those two services handle the requests they receive under their own privacy policies, published on their own websites.</p>
@@ -102,7 +102,7 @@ Last updated: 8 December 2026</p>
 <h2>2. ما ينزّله التطبيق، وما تراه تلك الخوادم</h2>
 <ul>
 <li><code>https://getdaleelak.com/api/v1/feed.json</code> - أسعار الذهب (عيار 18 و21 و24 والجنيه الذهب)، وتظهر في التطبيق بعنوان "الأسعار من دليلَك" مع تاريخ المصدر.</li>
-<li><code>https://open.er-api.com/v6/latest/USD</code> - سعر صرف الدولار الأمريكي المستخدم في تحويل العملات.</li>
+<li><code>https://open.er-api.com/v6/latest/USD</code> - سعر صرف الدولار الأمريكي، ولا يُطلب إلا كبديل: فسعر الدولار يصل عادةً داخل تغذية دليلَك، ولا يُطلب هذا الخادم إلا إذا لم تستجب تلك التغذية.</li>
 </ul>
 <p>الطلبان طلبان عاديان عبر HTTPS لملف بيانات عام. ولا يضع التطبيق في الطلب أي شيء كتبته أنت: لا اسم، ولا راتب، ولا مبالغ، ولا حساب، ولا معرّف للجهاز.</p>
 <p>وكما يحدث في أي طلب على الإنترنت، يرى الخادم الذي يجيب الاتصال: عنوان IP الخاص بك، والوقت، وتفاصيل الطلب المعتادة. وهذا يحدث لأن الطلب لا بد أن يصل إليه. والمطوّر لا يستقبل هذه المعلومات ولا يحتفظ بها ولا يستخدمها. وتتعامل هاتان الخدمتان مع الطلبات التي تصلهما وفق سياسات الخصوصية الخاصة بهما والمنشورة على مواقعهما.</p>
